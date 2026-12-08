@@ -1,0 +1,6 @@
+file_key,path,exists,size_mb
+train_transaction,/Users/prithvisingh/PycharmProjects/pythonProject/DS:ML projects/IEEE-CIS-Fraud-Detection/data/raw/train_transaction.csv,True,651.69
+train_identity,/Users/prithvisingh/PycharmProjects/pythonProject/DS:ML projects/IEEE-CIS-Fraud-Detection/data/raw/train_identity.csv,True,25.3
+test_transaction,/Users/prithvisingh/PycharmProjects/pythonProject/DS:ML projects/IEEE-CIS-Fraud-Detection/data/raw/test_transaction.csv,True,584.79
+test_identity,/Users/prithvisingh/PycharmProjects/pythonProject/DS:ML projects/IEEE-CIS-Fraud-Detection/data/raw/test_identity.csv,True,24.6
+sample_submission,/Users/prithvisingh/PycharmProjects/pythonProject/DS:ML projects/IEEE-CIS-Fraud-Detection/data/raw/sample_submission.csv,True,5.8

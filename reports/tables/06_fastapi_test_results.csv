@@ -1,0 +1,8 @@
+endpoint,status_code,success
+/,200,True
+/health,200,True
+/model-info,200,True
+/predict,200,True
+/predict-batch,200,True
+/predict-invalid,400,True
+/predict-batch-empty,400,True

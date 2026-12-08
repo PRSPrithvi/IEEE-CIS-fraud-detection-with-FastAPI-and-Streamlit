@@ -1,0 +1,2 @@
+model,roc_auc_holdout,avg_precision_holdout,log_loss_holdout,accuracy_holdout,precision_holdout,recall_holdout,f1_holdout
+XGBoost,0.8947046328337671,0.5158477474246743,0.09403467178344727,0.9737641254896648,0.7804878048780488,0.3425235160557898,0.47610459873760147

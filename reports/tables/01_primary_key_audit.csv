@@ -1,0 +1,5 @@
+dataset,rows,unique_transaction_ids,has_duplicate_transactionid
+train_transaction,590540,590540,False
+train_identity,144233,144233,False
+test_transaction,506691,506691,False
+test_identity,141907,141907,False

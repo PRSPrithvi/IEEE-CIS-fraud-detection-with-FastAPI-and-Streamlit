@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+.ipynb_checkpoints/
+
+# Jupyter
+*.ipynb_checkpoints
+*.nbconvert.ipynb
+
+# Data
+data/raw/
+data/interim/
+data/processed/
+*.parquet
+*.csv
+!reports/tables/*.csv
+
+# Model artifacts
+artifacts/
+deployment/*.joblib
+deployment/*.cbm
+deployment/*.pkl
+
+# Environment and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# OS and IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log

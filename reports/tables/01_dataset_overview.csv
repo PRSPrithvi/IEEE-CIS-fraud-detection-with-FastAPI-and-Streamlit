@@ -1,0 +1,3 @@
+dataset,rows,columns,contains_target_isFraud,memory_mb
+train_df,590540,434,True,1073.53
+test_df,506691,433,False,922.31

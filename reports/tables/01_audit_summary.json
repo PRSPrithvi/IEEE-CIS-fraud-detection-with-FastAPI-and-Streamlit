@@ -1,0 +1,12 @@
+{
+  "train_rows": 590540,
+  "train_columns": 435,
+  "test_rows": 506691,
+  "test_columns": 433,
+  "target_positive_rate_pct": 3.499,
+  "train_identity_coverage_pct": 24.42,
+  "test_identity_coverage_pct": 28.01,
+  "columns_with_ge_80pct_missing_train": 74,
+  "constant_column_count_train": 0,
+  "quasi_constant_column_count_train": 11
+}

@@ -1,0 +1,6 @@
+metric,value
+train_feature_count_excluding_non_production,433
+test_feature_count_excluding_non_production,433
+shared_feature_count,433
+columns_only_in_train_count,0
+columns_only_in_test_count,0
