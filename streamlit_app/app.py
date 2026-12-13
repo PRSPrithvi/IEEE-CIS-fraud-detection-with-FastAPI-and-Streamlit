@@ -9,7 +9,9 @@ import streamlit as st
 DEPLOYMENT_METADATA_PATH = Path(__file__).resolve().parent.parent / "deployment" / "deployment_metadata.json"
 HOLDOUT_PATH = Path(__file__).resolve().parent.parent / "data" / "processed" / "holdout_processed.parquet"
 
-API_BASE_URL = "http://127.0.0.1:8000"
+from config import get_api_base_url
+
+API_BASE_URL = get_api_base_url()
 API_PREDICT_ENDPOINT = f"{API_BASE_URL}/predict"
 API_HEALTH_ENDPOINT = f"{API_BASE_URL}/health"
 

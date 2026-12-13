@@ -1,0 +1,7 @@
+{
+  "github_repository": "https://github.com/YOUR_USERNAME/ieee-cis-fraud-detection",
+  "render_api_url": "https://your-render-api.onrender.com",
+  "streamlit_app_url": "https://your-streamlit-app.streamlit.app",
+  "deployment_date": "YYYY-MM-DD",
+  "notes": "FastAPI deployed on Render free tier. Streamlit deployed on Streamlit Community Cloud. Streamlit reads API_BASE_URL from secrets."
+}

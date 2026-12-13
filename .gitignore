@@ -24,9 +24,6 @@ data/processed/
 
 # Model artifacts
 artifacts/
-deployment/*.joblib
-deployment/*.cbm
-deployment/*.pkl
 
 # Environment and secrets
 .env
