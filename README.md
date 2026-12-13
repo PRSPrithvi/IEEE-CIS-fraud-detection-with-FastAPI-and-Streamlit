@@ -24,6 +24,8 @@ FastAPI inference service (Render)
         |
         v
 Streamlit demo UI (Streamlit Community Cloud)
+```
+
 
 ## Live demo
 
