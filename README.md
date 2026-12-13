@@ -2,6 +2,7 @@
 
 End-to-end fraud-detection capstone using the IEEE-CIS Fraud Detection dataset.
 
+
 ## Project overview
 
 This project builds a transaction-level fraud-risk scoring system with:
@@ -11,6 +12,7 @@ This project builds a transaction-level fraud-risk scoring system with:
 - threshold selection,
 - a FastAPI inference service,
 - and a Streamlit demo UI.
+
 
 ## Architecture
 
@@ -23,16 +25,15 @@ FastAPI inference service (Render)
         v
 Streamlit demo UI (Streamlit Community Cloud)
 
-```
-
-
 ## Live demo
 
-- Streamlit app:  ADD_STREAMLIT_URL 
-- FastAPI docs:  ADD_RENDER_URL/docs 
+- Streamlit app: ```ADD_STREAMLIT_URL```
+- FastAPI docs: ```ADD_RENDER_URL/docs```
+
 
 ## Repository structure
 
+```text
 .
 ├── api/
 │   ├── main.py
@@ -55,6 +56,7 @@ Streamlit demo UI (Streamlit Community Cloud)
 ├── render.yaml
 └── README.md
 
+```
 
 ## Modeling summary
 
@@ -65,41 +67,40 @@ Streamlit demo UI (Streamlit Community Cloud)
 - Threshold selection for fraud-review trade-offs.
 - Final model exported for API serving.
 
-## Local Development
+## Local development
 
 1. Install API dependencies
 
 ```bash
 pip install -r api/requirements.txt
-```
 
 2. Run FastAPI
 
 ```bash
 uvicorn api.main:app --reload --port 8000
-```
 
 3. Run Streamlit
 
 ```bash
 pip install -r streamlit_app/requirements.txt
 streamlit run streamlit_app/app.py
-```
+
 
 ## Deployment
 
-### FastAPI on Redner
+### FastAPI on Render
 
 - Create a new Web Service from the GitHub repository.
 - Build command:  pip install -r api/requirements.txt 
-- Start command:  uvicorn api.main:app --host 0.0.0.0 --port $PORT 
+- Start command:  uvicorn api.main:app --host 0.0.0.0 --port $PORT
 
 ### Streamlit on Streamlit Community Cloud
 
 - Create a new app from the GitHub repository.
-- Main file:  streamlit_app/app.py 
-- Add secret:  API_BASE_URL = "https://your-render-api.onrender.com" 
+- Main file: ```streamlit_app/app.py```
+- Add secret: ```API_BASE_URL = "https://your-render-api.onrender.com"```
 
 ## Notes
 
-Model artifacts and processed data are excluded from Git by default. For a public demo, upload the required artifacts to the deployment environment or use a small artifact-release strategy.
+Model artifacts and processed data are excluded from Git by default. For a public demo, upload the required artifacts to the deployment environment or ise a small artifact-release strategy.
+

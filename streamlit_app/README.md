@@ -19,27 +19,29 @@ From the project root:
 In another terminal:
 
 ```bash
-/opt/anaconda3/bin/python -m streamlit run streamlit_app/app.py
+/opt/anaconda3/bin/python -m streamlit run streamplit_app/app.py
 
 Then open:
 
 ```text
 http://localhost:8501
 
-## How this works
+## How it works:
 
 The Streamlit app:
+
 1. loads deployment metadata,
 2. loads a representative sample transaction,
 3. lets the user override selected fields,
-4. sends a complete feature payload to the FastAPI /predict endpoint,
+4. sends a complete feature payload to the FastAPI ```/predict``` endpoint,
 5. displays fraud probability, decision, and risk band.
+
 
 ## API connection
 
 The app expects the FastAPI service at:
 
-```text
+```text 
 http://127.0.0.1:8000
 
 If the API is not running, the app will display a connection error.
