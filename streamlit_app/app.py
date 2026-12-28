@@ -13,6 +13,9 @@ API_BASE_URL = "http://127.0.0.1:8000"
 API_PREDICT_ENDPOINT = f"{API_BASE_URL}/predict"
 API_HEALTH_ENDPOINT = f"{API_BASE_URL}/health"
 
+st.caption(f"API: {API_BASE_URL}")
+
+
 TARGET_COL = "isFraud"
 RANDOM_STATE = 9
 
