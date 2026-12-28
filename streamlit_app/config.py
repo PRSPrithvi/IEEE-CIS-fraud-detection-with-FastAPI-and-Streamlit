@@ -18,3 +18,4 @@ API_BASE_URL = (
 ).rstrip("/")
 
 API_PREDICT_ENDPOINT = f"{API_BASE_URL}/predict"
+API_HEALTH_ENDPOINT = f"{API_BASE_URL}/health"
