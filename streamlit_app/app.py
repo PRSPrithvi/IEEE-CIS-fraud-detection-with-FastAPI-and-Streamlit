@@ -7,7 +7,7 @@ import requests
 import streamlit as st
 
 DEPLOYMENT_METADATA_PATH = Path(__file__).resolve().parent.parent / "deployment" / "deployment_metadata.json"
-HOLDOUT_PATH = Path(__file__).resolve().parent.parent / "data" / "processed" / "holdout_processed.parquet"
+SAMPLE_PATH = Path(__file__).resolve().parent / "sample_transaction.json"
 
 API_BASE_URL = "http://127.0.0.1:8000"
 API_PREDICT_ENDPOINT = f"{API_BASE_URL}/predict"
@@ -34,9 +34,8 @@ def load_metadata():
 
 @st.cache_data
 def load_sample_transaction():
-    holdout_df = pd.read_parquet(HOLDOUT_PATH)
-    sample_transaction = holdout_df.sample(n=1, random_state=RANDOM_STATE)
-    return sample_transaction.iloc[0]
+    with open(SAMPLE_PATH, "r") as f:
+        return pd.Series(json.load(f))
 
 
 def make_json_safe(value):
