@@ -6,7 +6,10 @@ import pandas as pd
 import requests
 import streamlit as st
 
-from config import API_BASE_URL, API_PREDICT_ENDPOINT, API_HEALTH_ENDPOINT
+from config import API_BASE_URL
+
+API_PREDICT_ENDPOINT = f"{API_BASE_URL}/predict"
+API_HEALTH_ENDPOINT = f"{API_BASE_URL}/health"
 
 DEPLOYMENT_METADATA_PATH = Path(__file__).resolve().parent.parent / "deployment" / "deployment_metadata.json"
 SAMPLE_PATH = Path(__file__).resolve().parent / "sample_transaction.json"
