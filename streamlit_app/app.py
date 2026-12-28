@@ -6,6 +6,8 @@ import pandas as pd
 import requests
 import streamlit as st
 
+st.caption(f"API: {API_BASE_URL}")
+
 DEPLOYMENT_METADATA_PATH = Path(__file__).resolve().parent.parent / "deployment" / "deployment_metadata.json"
 SAMPLE_PATH = Path(__file__).resolve().parent / "sample_transaction.json"
 
@@ -13,7 +15,7 @@ API_BASE_URL = "http://127.0.0.1:8000"
 API_PREDICT_ENDPOINT = f"{API_BASE_URL}/predict"
 API_HEALTH_ENDPOINT = f"{API_BASE_URL}/health"
 
-st.caption(f"API: {API_BASE_URL}")
+
 
 
 TARGET_COL = "isFraud"
